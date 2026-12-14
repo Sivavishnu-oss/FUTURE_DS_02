@@ -97,6 +97,6 @@ Data cleaning · Data modelling · DAX · Dashboard design · Business storytell
 
 ## 9. How to Use
 
-1. Open `Superstore_Dashboard.pbix` in Power BI Desktop.
+1. Open `Task2.pbix` in Power BI Desktop.
 2. If prompted, update the CSV path under **Transform data > Data source settings**.
 3. Use the slicers to filter the report.
